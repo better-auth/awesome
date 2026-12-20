@@ -34,6 +34,7 @@ A curated list of awesome things related to <a href='https://github.com/better-a
 | `expo-passkey` | A Better Auth plugin enabling secure, passwordless authentication in Expo applications through native biometric authentication | [Link](https://github.com/iosazee/expo-passkey) |
 | `harmony` | A better-auth plugin for email & phone normalization and additional validation, blocking over 55,000 temporary email domains | [Link](https://github.com/GeKorm/better-auth-harmony) |
 | `cloudflare` | Integrate better-auth with Cloudflare Workers, D1, KV, R2, and geolocation services. Includes Next.js and Hono live demos with Drizzle schema migration scripts | [Link](https://github.com/zpg6/better-auth-cloudflare) |
+| `@rolebook/better-auth` | Add role-based and attribute-based permissions, resource sharing and invitations to Better Auth applications | [Link](https://rolebook.dev/docs/better-auth) |
 
 ## Projects (Open Source, >1k stars)
 
